@@ -3,14 +3,14 @@
 # Arrow _Firefly_ FMC paired with _I-Wave Arria 10 GX_
 < INSERT HOMEPAGE IMAGE >
 # Table of Contents
-1. [Introduction](#introduction) *create an intro page to link 
-2. [Platforms](#platforms)       *create an intro page to link 
+1. [Introduction](#introduction) 
+2. [Platforms](#platforms)      
 3. [14 GBPS _FireFly FMC_ Interface Interformation](LINK)
 4. [25/28 GBPS _FireFly FMC_ Interface Information](LINK)
-3. [IIO Oscilloscope&trade;](LINK)
-4. [IIO](LINK)
-5. [LibIIO&trade;](LINK)
-6. [Terms of Use](#terms-of-use)*create an TOU page to link 
+5. [IIO Oscilloscope&trade;](LINK)
+6. [IIO](LINK)
+7. [LibIIO&trade;](LINK)
+8. [Terms of Use](#terms-of-use)
 
 ## Introduction
 Space for Intro 
