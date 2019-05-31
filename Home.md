@@ -6,7 +6,7 @@
 1. [Introduction](#introduction) 
 2. [Platforms](#platforms)      
 3. [14 GBPS _FireFly FMC_ Interface Information](LINK)
-4. [25/28 GBPS _FireFly FMC_ Interface Information](LINK)
+4. [25/28 GBPS _FireFly FMC_ Interface Information](<https://github.com/ConnerZimmerman/practice/wiki/25-28-GBPS-FireFly-FMC-Information>)
 5. [IIO Oscilloscope&trade;](LINK)
 6. [IIO](LINK)
 7. [LibIIO&trade;](LINK)
