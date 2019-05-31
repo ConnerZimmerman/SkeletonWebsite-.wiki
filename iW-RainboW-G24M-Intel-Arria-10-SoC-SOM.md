@@ -1,3 +1,7 @@
+# iW RainboW G24M Intel Arria 10 SoC SOM
+
+![](https://github.com/ConnerZimmerman/practice/blob/master/arria-10-soc-fpga-som.jpg)
+
 # Overview
 * Arria 10 SoC System on Module is based on the Arria 10 SX family device with F34 package. The module is equipped with 32-bit DDR4 memory support for HPS with optional ECC and 64-bit DDR4 support for FPGA. All the IOs and high speed transceiver blocks will be available on the SOM board to board connector
 * The specifications of Arria 10 SOC FPGA System On Module (SOM) are given below:
@@ -37,3 +41,6 @@ SX270 (10AS027) FPGA Fabric
 ## Form Factor:
 * 95mm x 75mm
 * _Note *: 64-bit FPGA DDR4 support available only for SX480/GX480 or higher devices_
+
+# Block Diagram 
+![](https://github.com/ConnerZimmerman/practice/blob/master/Block%20diagram%20for%20Arria%2010.png)
