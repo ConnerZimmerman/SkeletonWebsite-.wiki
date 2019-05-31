@@ -1,1 +1,1 @@
-Footer 
+Information on this site was derived from:
