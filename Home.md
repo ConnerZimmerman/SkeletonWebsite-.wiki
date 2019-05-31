@@ -1,7 +1,7 @@
 
 #THIS IS AN OUTLINE OF THE PROJECT 
 # Arrow _Firefly FMC_ paired with _I-Wave Arria 10 GX_
-< INSERT HOMEPAGE IMAGE >
+
 # Table of Contents
 1. [Introduction](#introduction) 
 2. [Platforms](#platforms)  
@@ -14,18 +14,18 @@
 8. [Terms of Use](#terms-of-use)
 
 ## Introduction
-Space for Intro 
+* Space for Intro 
 
-A Platform Typically Consists of:
+* A Platform Typically Consists of:
 
-Example Designs Include:
+* Example Designs Include:
 
-Each platform is provided with a unique Quick Start Guide ensuring a good out-of-box experience. Complete example design source code is provided in repositories. This includes source for Linux and FPGA HDL code.
+* Each platform is provided with a unique Quick Start Guide ensuring a good out-of-box experience. Complete example design source code is provided in repositories. This includes source for Linux and FPGA HDL code.
 _All examples are based on original content provided by Suppliers_ 
 
 
 ## Platforms
-The following platforms are available
+The following platforms are available:
 
 * [XXXXX; Platform User Guide](LINK)
 * [XXXXXX; Platform User Guide](LINK)
