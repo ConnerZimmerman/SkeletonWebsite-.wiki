@@ -29,13 +29,13 @@ The following platforms are available
 * [XXXXX; Platform User Guide](LINK)
 * [XXXXXX; Platform User Guide](LINK)
 * [XXXXX; Platform User Guide](LINK)
-* [XXXXXXX; Platform User Guide(LINK)
+* [XXXXXXX; Platform User Guide](LINK)
 
 ## Terms of Use
 -->
   
 #### [Next-_FireFly Interface Information_](LINK)
-#### [Return to Table of Contents](LINK)
-#### [Return to Top of Page](LINK)
+#### [Return to Table of Contents](#Table of Contents)
+#### [Return to Top of Page](#Arrow _Firefly_ FMC paired with _I-Wave Arria 10 GX_)
 
 
