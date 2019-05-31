@@ -5,7 +5,7 @@
 # Table of Contents
 1. [Introduction](#introduction) 
 2. [Platforms](#platforms)      
-3. [14 GBPS _FireFly FMC_ Interface Interformation](LINK)
+3. [14 GBPS _FireFly FMC_ Interface Information](LINK)
 4. [25/28 GBPS _FireFly FMC_ Interface Information](LINK)
 5. [IIO Oscilloscope&trade;](LINK)
 6. [IIO](LINK)
