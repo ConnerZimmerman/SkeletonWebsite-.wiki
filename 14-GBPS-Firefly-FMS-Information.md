@@ -1,7 +1,6 @@
 # 14 Gbps FireFly 
 
-
-
+![](https://github.com/ConnerZimmerman/practice/blob/master/14%20Firefly.png)
 
 # Overview 
 Samtec's 14 Gbps FireFlyTM FMC Module provides up to 140 Gbps full-duplex bandwidth over 10 channels from an FPGA to an industry-standard multi-mode fiber optic cable. The FireFlyTM optical engines provide adjustable power levels to support cable lengths up to 100 m. The Samtec 14 Gbps FireFlyTM FMC Module supports Data Center, High Performance Computing and FPGA-to-FPGA protocols including Ethernet, InfiniBandTM, Fibre Channel and Aurora. 
