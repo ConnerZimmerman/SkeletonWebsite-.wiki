@@ -1,7 +1,5 @@
-FMC Firefly Card and our 28G FMC+ card 
-FMC+ cable extender   (or FMC extender)
-
-
+FPGA
+https://www.iwavesystems.com/iwave-launches-arria-10soc-som-module
 
 http://suddendocs.samtec.com/prints/hdr-153514-xx-mkt.pdf
 
