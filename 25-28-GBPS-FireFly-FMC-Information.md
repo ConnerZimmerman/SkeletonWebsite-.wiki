@@ -20,7 +20,9 @@ _Features taken from Samtec website_
 ## Reference Schematics
 These links will provide both schematics as well as part number information 
 
-[25 GBPS FireFly]<http://suddendocs.samtec.com/prints/ref-200772-xxx-xx-01-mkt.pdf>
+* [25 GBPS FireFly](<http://suddendocs.samtec.com/prints/ref-200772-xxx-xx-01-mkt.pdf>)
+
+* [28 GBPS FireFly](<http://suddendocs.samtec.com/prints/ref-200772-xxx-xx-01-mkt.pdf>)
 
 
 ## How to Obtain a License
