@@ -35,7 +35,7 @@ The following platforms are available
 -->
   
 #### [Next-_FireFly Interface Information_](LINK)
-#### [Return to Table of Contents](#TableofContents)
-#### [Return to Top of Page](#Arrow _Firefly_ FMC paired with _I-Wave Arria 10 GX_)
+#### [Return to Table of Contents](#Table-of-Contents)
+#### [Return to Top of Page](#Arrow-_Firefly_-FMC-paired-with-_I-Wave-Arria-10-GX_)
 
 
