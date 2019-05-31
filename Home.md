@@ -1,6 +1,6 @@
 
 #THIS IS AN OUTLINE OF THE PROJECT 
-# Arrow _Firefly_ FMC paired with _I-Wave Arria 10 GX_
+# Arrow _Firefly FMC_ paired with _I-Wave Arria 10 GX_
 < INSERT HOMEPAGE IMAGE >
 # Table of Contents
 1. [Introduction](#introduction) 
