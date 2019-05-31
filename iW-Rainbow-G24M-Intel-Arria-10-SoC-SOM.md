@@ -1,4 +1,4 @@
-# iW RainboW G24M Intel Arria 10 SoC SOM
+# _**iW Rainbow G24M Intel Arria 10 SoC SOM**_
 
 ![](https://github.com/ConnerZimmerman/practice/blob/master/arria-10-soc-fpga-som.jpg)
 
