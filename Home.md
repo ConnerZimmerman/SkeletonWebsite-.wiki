@@ -5,7 +5,7 @@
 # Table of Contents
 1. [Introduction](#introduction) 
 2. [Platforms](#platforms)  
-3. [iW RainboW G24M Intel Arria 10 SoC SOM](<https://github.com/ConnerZimmerman/practice/wiki/iW-RainboW-G24M-Intel-Arria-10-SoC-SOM>) 
+3. [iW Rainbow G24M Intel Arria 10 SoC SOM](<https://github.com/ConnerZimmerman/practice/wiki/iW-RainboW-G24M-Intel-Arria-10-SoC-SOM>) 
 3. [14 GBPS _FireFly FMC_ Information](<https://github.com/ConnerZimmerman/practice/wiki/14-GBPS-Firefly-FMS-Information>)
 4. [25/28 GBPS _FireFly FMC_ Information](<https://github.com/ConnerZimmerman/practice/wiki/25-28-GBPS-FireFly-FMC-Information>)
 5. [IIO Oscilloscope&trade;](LINK)
