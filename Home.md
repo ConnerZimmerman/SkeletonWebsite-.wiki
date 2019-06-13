@@ -8,7 +8,7 @@
 3. [iW Rainbow G24M Intel Arria 10 SoC SOM](<https://github.com/ConnerZimmerman/practice/wiki/iW-RainboW-G24M-Intel-Arria-10-SoC-SOM>) 
 3. [14 GBPS _FireFly FMC_ Information](<https://github.com/ConnerZimmerman/practice/wiki/14-GBPS-Firefly-FMS-Information>)
 4. [25/28 GBPS _FireFly FMC_ Information](<https://github.com/ConnerZimmerman/practice/wiki/25-28-GBPS-FireFly-FMC-Information>)
-5. [IIO Oscilloscope&trade;](LINK)
+5. [IIO Oscilloscope&trade;](<https://github.com/ConnerZimmerman/SkeletonWebsite-/wiki/IIO-Oscilloscope>)
 6. [IIO](LINK)
 7. [LibIIO&trade;](LINK)
 8. [Terms of Use](#terms-of-use)
