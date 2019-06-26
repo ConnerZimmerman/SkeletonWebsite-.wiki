@@ -9,8 +9,8 @@ Dual Core, ARM Cortex - A9 CPU @ 1.5GHz
 SX270 (10AS027) FPGA Fabric
 35mm x 35mm F34 Package
 
-## For a full schematic view click here 
-* 
+## For a full schematic view 
+* [Click Here](<https://github.com/ConnerZimmerman/SkeletonWebsite-/blob/master/IW-PRFXR-Schematic-CS-01-R1.0-REL0.13.pdf>)
 ## Memory:
 * 1GB DDR4 with optional ECC for HPS
 * 1GB SLC NAND Flash for HPS
