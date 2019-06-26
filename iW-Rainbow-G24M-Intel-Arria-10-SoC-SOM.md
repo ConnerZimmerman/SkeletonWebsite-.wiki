@@ -1,9 +1,10 @@
 # _**iW Rainbow G24M Intel Arria 10 SoC SOM**_
 
-![](https://github.com/ConnerZimmerman/practice/blob/master/arria-10-soc-fpga-som.jpg)
 
 # Overview
 * Arria 10 SoC System on Module is based on the Arria 10 SX family device with F34 package. The module is equipped with 32-bit DDR4 memory support for HPS with optional ECC and 64-bit DDR4 support for FPGA. All the IOs and high speed transceiver blocks will be available on the SOM board to board connector
+## For a full view of the Schematics Click Here
+
 * The specifications of Arria 10 SOC FPGA System On Module (SOM) are given below:
 SoC: Arria10 SoC
 Dual Core, ARM Cortex - A9 CPU @ 1.5GHz
