@@ -24,10 +24,9 @@ _All examples are based on original content provided by Suppliers_
 ## Platforms
 The following platforms are available:
 
-* [XXXXX; Platform User Guide](LINK)
+* [Firefly User Guide and Schematic](<https://github.com/ConnerZimmerman/SkeletonWebsite-/blob/master/Firefly%2014G%20Start%20Guide%20and%20Schematic.pdf>)
 * [XXXXXX; Platform User Guide](LINK)
-* [XXXXX; Platform User Guide](LINK)
-* [XXXXXXX; Platform User Guide](LINK)
+
 
 ## Terms of Use
 -->
