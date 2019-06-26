@@ -33,7 +33,7 @@ The following guides are available:
 * [Release Notes](<https://github.com/ConnerZimmerman/SkeletonWebsite-/blob/master/Arria10-ReleaseNotes.pdf>)
 -->
   
-#### [Next-_FireFly Interface Information_](LINK)
+#### [Next-_FireFly Interface Information_](<https://github.com/ConnerZimmerman/SkeletonWebsite-/wiki/14-GBPS-Firefly-FMS-Information>)
 #### [Return to Table of Contents](#Table-of-Contents)
 
 
