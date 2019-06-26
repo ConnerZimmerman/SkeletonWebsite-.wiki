@@ -30,7 +30,7 @@ The following guides are available:
 * [DevKit Hardware User guide](<https://github.com/ConnerZimmerman/SkeletonWebsite-/blob/master/DevKit-HardwareUserGuide.pdf>)
 
 ## Terms of Use
-* [Release Notes](<>)
+* [Release Notes](<https://github.com/ConnerZimmerman/SkeletonWebsite-/blob/master/Arria10-ReleaseNotes.pdf>)
 -->
   
 #### [Next-_FireFly Interface Information_](LINK)
