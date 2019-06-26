@@ -1,5 +1,5 @@
 # _**iW Rainbow G24M Intel Arria 10 SoC SOM**_
-![](https://www.bing.com/images/search?view=detailV2&ccid=4647+qWb&id=3CF47BC3A71473DA62BBC889DF03CC11274E7C52&thid=OIP.4647-qWbi7WPzVHhCuad8wHaJN&mediaurl=http%3A%2F%2Fwww.iwavesystems.com%2Fmedia%2Fcatalog%2Fproduct%2Fcache%2F1%2Fimage%2F9df78eab33525d08d6e5fb8d27136e95%2Fa%2Fr%2Farria-10-soc-som-iw-g24m-iwave-systems.jpg&exph=749&expw=602&q=arria+10+&simid=607994929406280594&selectedindex=9&mode=overlay&adlt=demote&shtp=GetUrl&shid=c83e92bc-9732-44a7-a3d4-e344692f0ba9&shtk=QXJyaWEgMTAgU29DIE1vZHVsZSB8IGlXYXZlIFN5c3RlbXM%3D&shdk=Rm91bmQgb24gQmluZyBmcm9tIHd3dy5pd2F2ZXN5c3RlbXMuY29t&shhk=Bhcqqu4SNCm834fZz5Xeyhm0VhY9eay%2FBaBUrlUSXlE%3D&form=EX0023&shth=OSH.ATEw3MIBQMp9HBp5IvZMdw)
+![](https://www.iwavesystems.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/a/r/arria-10-soc-som-iw-g24m-iwave-systems.jpg)
 
 # Overview
 * Arria 10 SoC System on Module is based on the Arria 10 SX family device with F34 package. The module is equipped with 32-bit DDR4 memory support for HPS with optional ECC and 64-bit DDR4 support for FPGA. All the IOs and high speed transceiver blocks will be available on the SOM board to board connector
