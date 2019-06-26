@@ -19,7 +19,15 @@ _Overview taken from Samtec website_
 * Supports up to 16 high-speed, multi-gigabit transceivers (TX and RX) operating at up to 25/28 Gbps per channel
 * Industry-standard MTP®/MPO connectors
 
-_Features taken from Samtec website_
+# Relevant Firefly Documents 
+* [Start Guide and Schematic](<https://github.com/ConnerZimmerman/SkeletonWebsite-/blob/master/Firefly%2014G%20Start%20Guide%20and%20Schematic.pdf>)
+
+* [Dev Kit Drawing](<https://github.com/ConnerZimmerman/SkeletonWebsite-/blob/master/Firefly%20Dev%20Kit%20Drawing.pdf>)
+
+* [Product Briefing](<https://github.com/ConnerZimmerman/SkeletonWebsite-/blob/master/Firefly%20FMC%20Product%20Brief.pdf>)
+
+* [Firefly Brochure](<https://github.com/ConnerZimmerman/SkeletonWebsite-/blob/master/Firefly%20Brochure.pdf>)
+
 
 ## Reference Schematics
 These links will provide both schematics as well as part number information 
@@ -28,9 +36,6 @@ These links will provide both schematics as well as part number information
 
 * [28 GBPS FireFly](<http://suddendocs.samtec.com/prints/ref-200772-xxx-xx-01-mkt.pdf>)
 
-
-## How to Obtain a License
-Link licensing info
 
 ##
 
