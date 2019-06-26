@@ -3,13 +3,14 @@
 
 # Overview
 * Arria 10 SoC System on Module is based on the Arria 10 SX family device with F34 package. The module is equipped with 32-bit DDR4 memory support for HPS with optional ECC and 64-bit DDR4 support for FPGA. All the IOs and high speed transceiver blocks will be available on the SOM board to board connector
-## For a full view of the Schematics Click Here
-
 * The specifications of Arria 10 SOC FPGA System On Module (SOM) are given below:
 SoC: Arria10 SoC
 Dual Core, ARM Cortex - A9 CPU @ 1.5GHz
 SX270 (10AS027) FPGA Fabric
 35mm x 35mm F34 Package
+
+## For a full schematic view click here 
+* 
 ## Memory:
 * 1GB DDR4 with optional ECC for HPS
 * 1GB SLC NAND Flash for HPS
