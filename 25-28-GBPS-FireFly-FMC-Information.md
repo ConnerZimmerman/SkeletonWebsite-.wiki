@@ -20,7 +20,7 @@ _Overview taken from Samtec website_
 * Industry-standard MTP®/MPO connectors
 
 # Relevant Firefly Documents 
-* [Start Guide and Schematic](<https://github.com/ConnerZimmerman/SkeletonWebsite-/blob/master/Firefly%2014G%20Start%20Guide%20and%20Schematic.pdf>)
+* [Start Guide and Schematic Need to fix link](<https://github.com/ConnerZimmerman/SkeletonWebsite-/blob/master/Firefly%2014G%20Start%20Guide%20and%20Schematic.pdf>)
 
 * [Dev Kit Drawing](<https://github.com/ConnerZimmerman/SkeletonWebsite-/blob/master/Firefly%20Dev%20Kit%20Drawing.pdf>)
 
